@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "updated": "2026-12-13T03:38:50.236Z",
+  "posts": [
+    {
+      "id": "mxa0q0219f5zr",
+      "remote": true,
+      "kind": "work",
+      "title": "萌宠读书App",
+      "desc": "识字不多，爱读书的小朋友，碰到了一个没耐心的爸爸，做出了这个app，那个字不会就点那个字。",
+      "body": "适配华为手机",
+      "url": "https://cdn.jsdelivr.net/gh/xiaowan-841022/my-site-files@main/files/MengChongDuShu-1.3.apk",
+      "tags": [],
+      "date": "2026-12-05T06:15:02.090Z"
+    },
+    {
+      "id": "mxa3heq2q4s33",
+      "remote": true,
+      "kind": "work",
+      "title": "单词小尾巴app",
+      "desc": "烟台小学三年级英语学习app，哪里不会点哪里。",
+      "body": "",
+      "url": "https://cdn.jsdelivr.net/gh/xiaowan-841022/my-site-files@main/files/_-1.1.apk",
+      "tags": [],
+      "date": "2026-12-05T07:32:20.042Z"
+    },
+    {
+      "id": "mxa-mutedots-13",
+      "remote": true,
+      "kind": "work",
+      "title": "消点 App",
+      "desc": "一键清掉通知、红点和桌面图标上的角标。微信、山东通在保护名单里不动，导航和音乐这类进行中的通知也保留。",
+      "body": "1.3 版：新增桌面角标清理，支持小米/华为/荣耀/OPPO/vivo/三星等机型（部分品牌需在系统设置里给角标权限）。安装包 29 KB，无联网、无广告。",
+      "url": "https://wo-zuo-de.surge.sh/downloads/mutedots-1.3.apk",
+      "tags": [
+        "安卓",
+        "工具"
+      ],
+      "date": "2026-12-13T10:22:00.000Z"
+    }
+  ],
+  "msgs": [
+    {
+      "id": "boot1",
+      "parent": null,
+      "name": "站长",
+      "text": "留言板开通了 👋 想聊什么、想吐槽什么都可以写在这儿，我看到都会回。",
+      "date": "2026-12-05T05:26:23.640Z",
+      "o": true
+    },
+    {
+      "id": "mxa3qaxd5fv7p",
+      "parent": null,
+      "name": "xiaowan",
+      "email": "732016297@qq.com",
+      "text": "网站分享的app或者其他文件，点击、然后点击打开链接就可以自动下载到电脑和手机里。\n大家有想法和需求可以留言，好的想法和需求会及时完成分享给大家。",
+      "date": "2026-12-05T07:39:15.025Z"
+    }
+  ]
+}
