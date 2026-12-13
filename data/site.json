@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-13T03:58:57.014Z",
+  "updated": "2026-12-13T04:00:27.539Z",
   "posts": [
     {
       "id": "mxa0q0219f5zr",
@@ -71,6 +71,14 @@
       "text": "第二条链路测试：queue 通道。",
       "date": "2026-12-13T03:58:20.467Z",
       "via": "queue"
+    },
+    {
+      "id": "t3-mxlbdvv6",
+      "parent": null,
+      "name": "测试访客",
+      "text": "第三条链路测试：邮件通道。",
+      "date": "2026-12-13T03:59:00.498Z",
+      "via": "mail"
     }
   ],
   "deleted": []
