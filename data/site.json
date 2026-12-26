@@ -1,7 +1,22 @@
 {
   "version": 2,
-  "updated": "2026-12-13T08:36:06.795Z",
+  "updated": "2026-12-26T04:00:41.618Z",
   "posts": [
+    {
+      "id": "mxa-deepseek-skill-studio-33",
+      "remote": true,
+      "kind": "work",
+      "title": "DeepSeek Skill Studio v3.3（开源 AI 智能体工作台）",
+      "desc": "在自己电脑上本地运行的 AI 智能体工作台：聊天、写代码跑代码、开浏览器抓网页、做技能。个人使用免费，商业开发需作者授权。",
+      "body": "点「打开链接」直接下载压缩包（约 44 KB），解压后双击 start.bat 一键启动（需 Node.js 18+）。源码：https://github.com/xiaowan-841022/DeepSeek-Skill-Studio 。用之前请读 README 里的「风险与不完善」：代码执行器不是安全沙箱，请勿直接跑来路不明的代码。",
+      "url": "https://xiaowan-841022.github.io/my-site-files/files/DeepSeek-Skill-Studio-v3.3-open-source.zip",
+      "tags": [
+        "开源",
+        "AI",
+        "工具"
+      ],
+      "date": "2026-12-26T12:00:00.000Z"
+    },
     {
       "id": "mxa0q0219f5zr",
       "remote": true,
